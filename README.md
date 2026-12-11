@@ -50,7 +50,3 @@ for both wine colors. It went from 1.8% to 46.3% for red wines and from
 7.5% to 51.4% for white wines. The full six-row result is in
 `output/wine_quality_by_alcohol.csv`.
 
-## License
-
-The project code is licensed under the [MIT License](LICENSE).
-The wine data comes from the [UCI Wine Quality dataset](https://archive.ics.uci.edu/dataset/186/wine+quality) and is distributed under the terms listed on the dataset page.
