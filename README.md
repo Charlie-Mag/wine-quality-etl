@@ -6,8 +6,7 @@ red and white wines.
 
 ## Data
 
-The two input CSV files are in `Data/`. They come from the
-[UCI Wine Quality dataset](https://archive.ics.uci.edu/dataset/186/wine+quality).
+The two input CSV files are in `Data/`. They come from the [UCI Wine Quality dataset](https://archive.ics.uci.edu/dataset/186/wine+quality) by Paulo Cortez Paulo Cortez, A. Cerdeira, F. Almeida, T. Matos, J. Reis.
 
 ## What the pipeline does
 
