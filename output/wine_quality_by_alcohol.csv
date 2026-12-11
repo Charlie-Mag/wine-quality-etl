@@ -1,0 +1,7 @@
+wine_type,alcohol_group,total_samples,scored_7_or_higher,percent_scoring_7_or_higher
+red,under 10%,680,12,1.8
+red,10% to under 12%,757,130,17.2
+red,12% and above,162,75,46.3
+white,under 10%,1923,145,7.5
+white,10% to under 12%,2162,497,23.0
+white,12% and above,813,418,51.4
